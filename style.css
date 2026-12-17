@@ -73,16 +73,53 @@ h2 {
     max-width: 800px;
 }
 
+/* Hierarquia de botões no hero: coluna de largura uniforme */
 .hero-cta {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
+    gap: 12px;
+    width: 100%;
 }
 
 .hero-cta .btn-cta {
     width: 100%;
-    max-width: 360px;
+    max-width: 340px;
+    padding: 15px 24px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+}
+
+/* Primário (ação principal): sólido dourado */
+.hero-cta .btn-primary {
+    background-color: var(--accent-gold);
+    color: var(--primary-green);
+    box-shadow: 0 4px 14px rgba(255, 212, 0, 0.3);
+}
+
+/* Secundário: contorno dourado — não briga com o primário */
+.hero-cta .btn-secondary {
+    background-color: transparent;
+    color: var(--accent-gold);
+    border: 2px solid var(--accent-gold);
+    box-shadow: none;
+}
+
+/* Subtítulo do hero: frase única de proposta de valor */
+.hero-text .hero-subtitle {
+    font-size: 1.15rem;
+    color: var(--text-muted);
+    max-width: 640px;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+
+/* Bloco inferior do hero: CTAs + prova numérica */
+.hero-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
 }
 
 .hero-text h1 {
@@ -230,6 +267,63 @@ h2 {
     color: var(--text-muted);
     text-transform: none;
     margin-top: 6px;
+}
+
+/* AGRUPADOR DAS DISCIPLINAS (acordeão — reaproveita o visual do FAQ) */
+.disc-accordion {
+    background-color: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 8px;
+    margin-bottom: 14px;
+    transition: border-color 0.2s;
+}
+
+.disc-accordion[open] {
+    border-color: var(--accent-gold);
+}
+
+#disciplinas .disc-accordion:first-of-type {
+    margin-top: 0;
+}
+
+.disc-accordion summary {
+    padding: 18px 22px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--text-white);
+}
+
+.disc-accordion summary::-webkit-details-marker {
+    display: none;
+}
+
+.disc-accordion summary::after {
+    content: "+";
+    font-size: 1.4rem;
+    color: var(--accent-gold);
+    font-weight: bold;
+}
+
+.disc-accordion[open] summary::after {
+    content: "−";
+}
+
+.disc-accordion summary small {
+    color: var(--accent-gold);
+    font-weight: bold;
+    font-size: 0.85rem;
+    margin-left: auto;
+    margin-right: 14px;
+    text-align: right;
+}
+
+.disc-accordion .features-grid {
+    padding: 0 20px 20px;
 }
 
 #disciplinas .feature-card {
@@ -984,6 +1078,10 @@ footer nav a:not(:last-child)::after {
         font-size: 1.1rem;
     }
 
+    .hero-text .hero-subtitle {
+        font-size: 1.05rem;
+    }
+
     h2 {
         font-size: 1.6rem;
     }
@@ -992,6 +1090,74 @@ footer nav a:not(:last-child)::after {
 @media (max-width: 480px) {
     .hero-text p {
         font-size: 1rem;
+    }
+
+    .hero-text .hero-subtitle {
+        font-size: 1rem;
+    }
+}
+
+/* HERO NO DESKTOP: texto/botões à esquerda, banner à direita */
+@media (min-width: 900px) {
+    .hero-grid {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        grid-template-areas:
+            "top banner"
+            "bottom banner";
+        align-items: center;
+        gap: 20px 40px;
+    }
+
+    .hero-grid > .hero-text {
+        grid-area: top;
+        text-align: left;
+    }
+
+    .hero-grid > .hero-text h1 {
+        margin: 0 0 20px 0;
+    }
+
+    .hero-grid > .hero-text .hero-subtitle {
+        margin: 0;
+        max-width: none;
+    }
+
+    .hero-banner {
+        grid-area: banner;
+    }
+
+    .hero-bottom {
+        grid-area: bottom;
+        align-items: flex-start;
+    }
+
+    /* Botões em coluna alinhada à esquerda, largura igual e sem quebra */
+    .hero-cta {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .hero-cta .btn-cta {
+        width: 100%;
+        max-width: 440px;
+    }
+
+    .hero-stats {
+        justify-content: space-between;
+        margin: 0;
+        max-width: none;
+        gap: 12px 16px;
+        padding: 20px 16px;
+    }
+
+    .hero-stats .stat {
+        min-width: 110px;
+    }
+
+    .hero-stats .stat span {
+        font-size: 0.75rem;
     }
 }
 

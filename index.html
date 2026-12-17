@@ -34,10 +34,13 @@
     <!-- CABEÇALHO / HERO (H1 OTIMIZADO PARA BUSCAS) -->
     <header class="hero">
         <div class="container hero-grid">
-            <div class="hero-text">
+            <div class="hero-text hero-top">
                 <h1><span>O App Completo para Sua Preparação como Agente Comercial do Banco do Brasil</span></h1>
-
+                <p class="hero-subtitle">Transforme seu celular em uma plataforma completa de estudo e comece
+                    <span class="hl-free">grátis</span> pelo Módulo 1 de Língua Portuguesa I, Conhecimentos
+                    Bancários I e Vendas e Negociação I.</p>
             </div>
+
             <div class="hero-banner">
                 <picture>
                     <source media="(max-width: 480px)" srcset="img/banner-mobile.jpg" width="768" height="375">
@@ -47,23 +50,20 @@
                 </picture>
             </div>
 
-            <div class="hero-stats" role="list" aria-label="Números do aplicativo">
-                <div class="stat" role="listitem"><strong>1.300</strong><span>questões comentadas</span></div>
-                <div class="stat" role="listitem"><strong>26</strong><span>disciplinas</span></div>
-                <div class="stat" role="listitem"><strong>130</strong><span>módulos de estudo</span></div>
-                <div class="stat" role="listitem"><strong>100%</strong><span>offline</span></div>
-            </div>
-
-            <div class="hero-text">
-                <p>Transforme seu celular em uma plataforma completa de preparação para o cargo de Agente Comercial
-                    do Banco do Brasil.</p>
-                <p>Comece <span class="hl-free">grátis</span> pelo Módulo 1 de Língua Portuguesa I, Conhecimentos
-                    Bancários I e Vendas e Negociação I antes de decidir
-                    comprar.</p>
+            <div class="hero-bottom">
+                <!-- Hierarquia: primário = baixar grátis (sólido) · secundário = ver planos (contorno) -->
                 <div class="hero-cta">
-                    <a href="#precos" class="btn-cta">Planos Mensal, Anual e Vitalício</a>
-                    <a href="https://play.google.com/store/apps/details?id=br.com.sdiascode.bancobrasil" target="_blank" rel="noopener"
-                        class="btn-cta">Baixar grátis na Google Play</a>
+                    <a href="https://play.google.com/store/apps/details?id=br.com.sdiascode.bancobrasil"
+                        target="_blank" rel="noopener" class="btn-cta btn-primary">Baixar grátis na Google Play</a>
+                    <a href="#precos" class="btn-cta btn-secondary">Ver planos (Mensal, Anual e Vitalício)</a>
+                </div>
+
+                <!-- Prova numérica (escaneável) -->
+                <div class="hero-stats" role="list" aria-label="Números do aplicativo">
+                    <div class="stat" role="listitem"><strong>1.300</strong><span>questões comentadas</span></div>
+                    <div class="stat" role="listitem"><strong>26</strong><span>disciplinas</span></div>
+                    <div class="stat" role="listitem"><strong>130</strong><span>módulos de estudo</span></div>
+                    <div class="stat" role="listitem"><strong>100%</strong><span>offline</span></div>
                 </div>
             </div>
         </div>
@@ -98,10 +98,6 @@
                     </article>
                 </div>
 
-                <div class="cta-buttons">
-                    <a href="https://play.google.com/store/apps/details?id=br.com.sdiascode.bancobrasil" target="_blank" rel="noopener"
-                        class="btn-cta">Baixar grátis na Google Play</a>
-                </div>
             </div>
         </section>
 
@@ -112,10 +108,13 @@
                 <p class="section-subtitle">26 disciplinas · 130 módulos · 1.300 questões abordadas — a mesma
                     grade da tela <strong>Conteúdo do app</strong>, com os cinco módulos de cada disciplina.</p>
 
-                <h3 class="grupo-titulo">Língua Portuguesa e Inglês
-                    <span class="grupo-resumo">5 disciplinas · 25 módulos · 250 questões</span>
-                </h3>
-                <div class="features-grid">
+                <details class="disc-accordion" open>
+                    <summary>
+                        <span>Língua Portuguesa e Inglês</span>
+                        <small>5 disciplinas · 25 módulos · 250 questões</small>
+                    </summary>
+                    <div class="features-grid disc-grid">
+<div class="features-grid">
                     <article class="feature-card">
                         <h4>Língua Portuguesa I (Interpretação textual, coesão e coerência)</h4>
                         <ol class="modulos-lista">
@@ -167,11 +166,16 @@
                         </ol>
                     </article>
                 </div>
+                    </div>
+                </details>
 
-                <h3 class="grupo-titulo">Matemática e Matemática Financeira
-                    <span class="grupo-resumo">5 disciplinas · 25 módulos · 250 questões</span>
-                </h3>
-                <div class="features-grid">
+                <details class="disc-accordion">
+                    <summary>
+                        <span>Matemática e Matemática Financeira</span>
+                        <small>5 disciplinas · 25 módulos · 250 questões</small>
+                    </summary>
+                    <div class="features-grid disc-grid">
+<div class="features-grid">
                     <article class="feature-card">
                         <h4>Matemática I (Conjuntos, proporção e regra de três)</h4>
                         <ol class="modulos-lista">
@@ -223,11 +227,16 @@
                         </ol>
                     </article>
                 </div>
+                    </div>
+                </details>
 
-                <h3 class="grupo-titulo">Informática
-                    <span class="grupo-resumo">4 disciplinas · 20 módulos · 200 questões</span>
-                </h3>
-                <div class="features-grid">
+                <details class="disc-accordion">
+                    <summary>
+                        <span>Informática</span>
+                        <small>4 disciplinas · 20 módulos · 200 questões</small>
+                    </summary>
+                    <div class="features-grid disc-grid">
+<div class="features-grid">
                     <article class="feature-card">
                         <h4>Informática I (Sistemas operacionais e editores)</h4>
                         <ol class="modulos-lista">
@@ -269,11 +278,16 @@
                         </ol>
                     </article>
                 </div>
+                    </div>
+                </details>
 
-                <h3 class="grupo-titulo">Conhecimentos Bancários
-                    <span class="grupo-resumo">4 disciplinas · 20 módulos · 200 questões</span>
-                </h3>
-                <div class="features-grid">
+                <details class="disc-accordion">
+                    <summary>
+                        <span>Conhecimentos Bancários</span>
+                        <small>4 disciplinas · 20 módulos · 200 questões</small>
+                    </summary>
+                    <div class="features-grid disc-grid">
+<div class="features-grid">
                     <article class="feature-card">
                         <h4>Conhecimentos Bancários I (Estrutura do Sistema Financeiro Nacional)</h4>
                         <ol class="modulos-lista">
@@ -315,11 +329,16 @@
                         </ol>
                     </article>
                 </div>
+                    </div>
+                </details>
 
-                <h3 class="grupo-titulo">Atualidades do Mercado Financeiro
-                    <span class="grupo-resumo">2 disciplinas · 10 módulos · 100 questões</span>
-                </h3>
-                <div class="features-grid">
+                <details class="disc-accordion">
+                    <summary>
+                        <span>Atualidades do Mercado Financeiro</span>
+                        <small>2 disciplinas · 10 módulos · 100 questões</small>
+                    </summary>
+                    <div class="features-grid disc-grid">
+<div class="features-grid">
                     <article class="feature-card">
                         <h4>Atualidades do Mercado Financeiro I (Bancos digitais, fintechs e inovação)</h4>
                         <ol class="modulos-lista">
@@ -341,11 +360,16 @@
                         </ol>
                     </article>
                 </div>
+                    </div>
+                </details>
 
-                <h3 class="grupo-titulo">Vendas e Negociação
-                    <span class="grupo-resumo">6 disciplinas · 30 módulos · 300 questões</span>
-                </h3>
-                <div class="features-grid">
+                <details class="disc-accordion">
+                    <summary>
+                        <span>Vendas e Negociação</span>
+                        <small>6 disciplinas · 30 módulos · 300 questões</small>
+                    </summary>
+                    <div class="features-grid disc-grid">
+<div class="features-grid">
                     <article class="feature-card">
                         <h4>Vendas e Negociação I (Estratégia e comportamento do consumidor)</h4>
                         <ol class="modulos-lista">
@@ -407,11 +431,9 @@
                         </ol>
                     </article>
                 </div>
+                    </div>
+                </details>
 
-                <div class="cta-buttons">
-                    <a href="https://play.google.com/store/apps/details?id=br.com.sdiascode.bancobrasil" target="_blank" rel="noopener"
-                        class="btn-cta">Baixar grátis na Google Play</a>
-                </div>
             </div>
         </section>
 
@@ -459,10 +481,6 @@
                 </div>
                 <p class="section-subtitle"><strong>Menos tempo procurando. Mais tempo praticando.</strong>
                     São 1.300 questões comentadas em 26 disciplinas e 130 módulos, direto no celular.</p>
-                <div class="cta-buttons">
-                    <a href="https://play.google.com/store/apps/details?id=br.com.sdiascode.bancobrasil" target="_blank" rel="noopener"
-                        class="btn-cta">Baixar grátis na Google Play</a>
-                </div>
             </div>
         </section>
 
@@ -494,10 +512,6 @@
                     </article>
                 </div>
 
-                <div class="cta-buttons">
-                    <a href="https://play.google.com/store/apps/details?id=br.com.sdiascode.bancobrasil" target="_blank" rel="noopener"
-                        class="btn-cta">Baixar grátis na Google Play</a>
-                </div>
             </div>
         </section>
 
@@ -578,6 +592,7 @@
                             <li>Receba explicações imediatamente</li>
                             <li>Acesso vitalício ao app</li>
                             <li>Sem cobranças recorrentes</li>
+                            <li><strong>Pague uma única vez — equivale a menos de 4 meses do plano mensal</strong></li>
                         </ul>
 
                     </article>
@@ -667,10 +682,6 @@
                             <small>video/video_promo.mp4</small>
                         </div>
                     </div>
-                </div>
-                <div class="cta-buttons">
-                    <a href="https://play.google.com/store/apps/details?id=br.com.sdiascode.bancobrasil" target="_blank" rel="noopener"
-                        class="btn-cta">Baixar grátis na Google Play</a>
                 </div>
             </div>
         </section>
