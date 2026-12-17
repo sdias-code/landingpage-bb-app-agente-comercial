@@ -229,7 +229,7 @@ h2 {
 /* RECURSOS */
 .features-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
     gap: 30px;
 }
 
@@ -369,7 +369,7 @@ h2 {
 
 .showcase-text {
     flex: 1;
-    min-width: 300px;
+    min-width: min(300px, 100%);
 }
 
 .showcase-text h3 {
@@ -380,7 +380,7 @@ h2 {
 
 .showcase-img {
     flex: 1;
-    min-width: 300px;
+    min-width: min(300px, 100%);
     text-align: center;
 }
 
@@ -431,7 +431,7 @@ h2 {
 
 .pricing-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
     gap: 30px;
     margin-top: 40px;
 }
@@ -481,7 +481,7 @@ h2 {
 #comparativo .features-grid {
     max-width: 880px;
     margin: 0 auto 28px auto;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
     gap: 20px;
 }
 
@@ -1202,4 +1202,36 @@ footer nav a:not(:last-child)::after {
     aspect-ratio: 9 / 16;
     min-height: 420px;
     border-radius: 16px;
+}
+/* STATS DO HERO EM 2×2 QUANDO A COLUNA É ESTREITA (zoom 130–150%)
+   Abaixo de ~1200px a coluna esquerda não comporta os 4 números em 1 linha
+   e o "100%" ficava órfão numa segunda linha; em 2×2 o bloco fica equilibrado. */
+@media (min-width: 900px) and (max-width: 1199px) {
+    .hero-stats {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px 12px;
+        justify-items: center;
+        padding: 18px 16px;
+    }
+
+    .hero-stats .stat {
+        min-width: 0;
+    }
+}
+
+/* STATS EM 2×2 EM TABLETS/FONES (<=800px): evita "100%" órfão numa 2ª
+   linha quando os 4 números não cabem em 1 linha com gap de 40px. */
+@media (max-width: 800px) {
+    .hero-stats {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px 12px;
+        justify-items: center;
+        padding: 18px 16px;
+    }
+
+    .hero-stats .stat {
+        min-width: 0;
+    }
 }
