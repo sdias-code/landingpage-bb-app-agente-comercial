@@ -23,6 +23,8 @@ Landing page do aplicativo **Banco Brasil: Quiz & Simulados** para concurso de A
 
 ## Pendências
 
+- **Ao concluir a auditoria externa das 26 disciplinas**: trocar no FAQ a frase "está sob revisão externa em andamento" por "concluiu a revisão externa das 26 disciplinas" e remover do card "Auditoria em andamento" a menção de que só a primeira leva (Atualidades do Mercado Financeiro I) está pronta — depois, atualizar a tag para "Auditoria concluída".
+
 - Confirmar preços dos planos na Play Console antes do release
 
 ## Imagens
