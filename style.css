@@ -1333,3 +1333,9 @@ footer nav a:not(:last-child)::after {
     letter-spacing: 0.02em;
     text-decoration: underline;
 }
+
+/* Vídeo temporariamente comentado no HTML (info09): o carrossel assume o espaço */
+.app-showcase-container.no-video .showcase-carousel {
+    max-width: 600px;
+    width: 100%;
+}
