@@ -6,6 +6,7 @@ Landing page do aplicativo **Banco Brasil: Quiz & Simulados** para concurso de A
 
 - **Hero** — Apresentação do app com links para a Google Play e planos
 - **Módulos** — Como o app pode acelerar a aprovação
+- **Conteúdo Vivo vs PDFs Desatualizados** — por que PDFs antigos arriscam a aprovação: normas revogadas reais (Res. CMN 4.656/2018 → 5.050/2022, Lei 15.588/2026, LGPD 15.352/2026) + auditoria em andamento + links âncora
 - **Disciplinas** — As 26 disciplinas do edital (130 módulos, 1.300 questões), no formato da tela Conteúdo do app
 - **Dinâmica** — Metodologia de estudo ativo com questões comentadas
 - **Offline** — Banco de dados SQLite integrado, funciona sem internet
